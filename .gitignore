@@ -26,3 +26,4 @@ yarn-error.log*
 .idea/codeStyles/codeStyleConfig.xml
 .idea/inspectionProfiles/Project_Default.xml
 .idea/vcs.xml
+/.idea/
