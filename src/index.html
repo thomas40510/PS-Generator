@@ -1,144 +1,82 @@
-<!doctype html>
+<!DOCTYPE html>
 <!--
-  Material Design Lite
-  Copyright 2015 Google Inc. All rights reserved.
-
-  Licensed under the Apache License, Version 2.0 (the "License");
-  you may not use this file except in compliance with the License.
-  You may obtain a copy of the License at
-
-      https://www.apache.org/licenses/LICENSE-2.0
-
-  Unless required by applicable law or agreed to in writing, software
-  distributed under the License is distributed on an "AS IS" BASIS,
-  WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-  See the License for the specific language governing permissions and
-  limitations under the License
+  The One And Only PS Generator v2 — static edition
 -->
 <html lang="fr">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="description" content="A front-end template that helps you build fast, modern mobile web apps.">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
-    <title>Material Design Lite</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PS Generator</title>
 
-    <!-- Add to homescreen for Chrome on Android -->
-    <meta name="mobile-web-app-capable" content="yes">
-    <link rel="icon" sizes="192x192" href="images/android-desktop.png">
-
-    <!-- Add to homescreen for Safari on iOS -->
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black">
-    <meta name="apple-mobile-web-app-title" content="Material Design Lite">
-    <link rel="apple-touch-icon-precomposed" href="images/ios-desktop.png">
-
-    <!-- Tile icon for Win8 (144x144 + tile color) -->
-    <meta name="msapplication-TileImage" content="images/touch/ms-touch-icon-144x144-precomposed.png">
-    <meta name="msapplication-TileColor" content="#3372DF">
-
-    <link rel="shortcut icon" href="images/favicon.png">
-    <!-- SEO: If your mobile URL is different from the desktop URL, add a canonical link to the desktop page https://developers.google.com/webmasters/smartphone-sites/feature-phones -->
-    <!--
-    <link rel="canonical" href="http://www.example.com/">
-    -->
-
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:regular,bold,italic,thin,light,bolditalic,black,medium&amp;lang=en">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
-    <link rel="stylesheet" href="https://code.getmdl.io/1.3.0/material.teal-red.min.css">
-    <link rel="stylesheet" href="styles.css">
-    <script
-            src="https://code.jquery.com/jquery-3.6.0.min.js"
-            integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4="
-            crossorigin="anonymous"
-    ></script>
-
-    <script src="https://cdn.tiny.cloud/1/isgykoss32767fueg9b4i2bmq6au09tmf2s8p5gfsoa9fp6e/tinymce/7/tinymce.min.js"
-            referrerpolicy="origin"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@tinymce/tinymce-jquery@2/dist/tinymce-jquery.min.js"></script>
-
+  <link rel="stylesheet" href="style.css">
+  <script src="psgen.js" defer></script>
 </head>
 <body>
-<div class="demo-layout mdl-layout mdl-layout--fixed-header mdl-js-layout mdl-color--grey-100">
-    <header class="demo-header mdl-layout__header mdl-layout__header--scroll mdl-color--grey-100 mdl-color-text--grey-800">
-        <div class="mdl-layout__header-row">
-            <span class="mdl-layout-title">Material Design Lite</span>
-            <div class="mdl-layout-spacer"></div>
-            <div class="mdl-textfield mdl-js-textfield mdl-textfield--expandable">
-                <label class="mdl-button mdl-js-button mdl-button--icon" for="search">
-                    <i class="material-icons">search</i>
-                </label>
-                <div class="mdl-textfield__expandable-holder">
-                    <input class="mdl-textfield__input" type="text" id="search">
-                    <label class="mdl-textfield__label" for="search">Enter your query...</label>
-                </div>
-            </div>
-        </div>
-    </header>
-    <div class="demo-ribbon"></div>
-    <main class="demo-main mdl-layout__content">
-        <div class="demo-container mdl-grid">
-            <div class="mdl-cell mdl-cell--2-col mdl-cell--hide-tablet mdl-cell--hide-phone"></div>
-            <div class="mdl-color--white mdl-shadow--4dp content mdl-color-text--grey-800 mdl-cell mdl-cell--8-col">
-                <div>
-                    <label for="tiny"></label>
-                    <textarea id="tiny">&lt;p&gt;Welcome to the TinyMCE jQuery example!&lt;/p&gt;</textarea>
-                </div>
-                <script>
-                    $("textarea#tiny").tinymce({
-                        height: 500,
-                        menubar: false,
-                        plugins: [
-                            "advlist",
-                            "autolink",
-                            "lists",
-                            "link",
-                            "image",
-                            "charmap",
-                            "preview",
-                            "anchor",
-                            "searchreplace",
-                            "visualblocks",
-                            "fullscreen",
-                            "insertdatetime",
-                            "media",
-                            "table",
-                            "code",
-                            "help",
-                            "wordcount",
-                        ],
-                        toolbar:
-                            "fontfamily fontsize | bold italic underline strikethrough forecolor backcolor | " +
-                            "alignleft aligncenter alignright alignjustify | " +
-                            "bullist numlist outdent indent | removeformat | help",
-                    });
-                </script>
+<main>
+  <header>
+    <div class="logo" aria-hidden="true">PS</div>
+    <h1>The One And Only Générateur de PS V2_NG</h1>
+    <p>For polyvalent engineers @ ENSTA Breton</p>
+  </header>
 
-            </div>
-        </div>
-        <div class="mdl-layout-spacer"></div>
-        <div class="mdl-layout content mdl-cell mdl-cell--5-col">
-            <button id="get-content" class="mdl-button mdl-js-button mdl-button--raised mdl-js-ripple-effect mdl-button--accent">
-                Get Content
-            </button>
-            <script>
-                $("#get-content").click(function () {
-                    alert(tinymce.activeEditor.getContent());
-                });
-            </script>
+  <section class="card">
+    <label class="field" for="nbrPyramids">Pyramides</label>
+    <input id="nbrPyramids" type="number" min="1" value="1">
+    <p class="hint">Le texte est découpé en autant de pyramides (blocs de lignes consécutives).</p>
+  </section>
 
-        </div>
-        <!-- Centered material button to get the content -->
-        <footer class="demo-footer mdl-mini-footer">
-            <div class="mdl-mini-footer--left-section">
-                <ul class="mdl-mini-footer--link-list">
-                    <li><a href="#">Help</a></li>
-                    <li><a href="#">Privacy and Terms</a></li>
-                    <li><a href="#">User Agreement</a></li>
-                </ul>
-            </div>
-        </footer>
-    </main>
-</div>
+  <section>
+    <div class="toolbar" role="toolbar" aria-label="Mise en forme">
+      <button type="button" data-cmd="undo" title="Annuler">↶</button>
+      <button type="button" data-cmd="redo" title="Rétablir">↷</button>
+      <span class="sep"></span>
+      <button type="button" data-cmd="bold" title="Gras"><b>B</b></button>
+      <button type="button" data-cmd="italic" title="Italique"><i>I</i></button>
+      <button type="button" data-cmd="underline" title="Souligné"><u>U</u></button>
+      <button type="button" data-cmd="strikeThrough" title="Barré"><s>S</s></button>
+      <span class="sep"></span>
+      <select id="fontName" title="Police" aria-label="Police">
+        <option value="">Police</option>
+        <option>Arial</option><option>Georgia</option><option>Times New Roman</option>
+        <option>Courier New</option><option>Verdana</option><option>Comic Sans MS</option>
+      </select>
+      <select id="fontSize" title="Taille" aria-label="Taille">
+        <option value="">Taille</option>
+        <option value="1">8 pt</option><option value="2">10 pt</option><option value="3">12 pt</option>
+        <option value="4">14 pt</option><option value="5">18 pt</option><option value="6">24 pt</option>
+        <option value="7">36 pt</option>
+      </select>
+      <span class="sep"></span>
+      <label class="color" title="Couleur du texte">A <input type="color" id="foreColor" value="#d32f2f"></label>
+      <label class="color" title="Surlignage">▮ <input type="color" id="backColor" value="#fff176"></label>
+      <button type="button" data-cmd="removeFormat" title="Effacer la mise en forme">⌫ Format</button>
+      <span class="sep"></span>
+      <div class="emoji-wrap">
+        <button type="button" id="emojiBtn" title="Emojis">😀</button>
+        <div class="emoji-pop" id="emojiPop"></div>
+      </div>
+    </div>
+    <div id="editor" contenteditable="true" spellcheck="true"
+         data-placeholder="Ceci est un texte random&#10;sans contenu particulier&#10;permettant d'illustrer&#10;comment ça marche&#10;en vrai..."
+         aria-label="Votre texte, une ligne par ligne"></div>
+    <p class="hint">Entrez votre texte normalement, ligne après ligne (une ligne = un PS).</p>
+  </section>
+
+  <div class="actions">
+    <button class="primary" id="btn" type="button">Ça part !</button>
+    <button class="secondary" id="copyBtn" type="button" title="Copier le résultat (avec la mise en forme)">📋 Copier</button>
+  </div>
+  <div id="status" role="status" aria-live="polite" style="text-align:center"></div>
+
+  <section class="card">
+    <div class="result-head"><strong>Vos 💫merveilleux💫 PS</strong><span id="count"></span></div>
+    <div id="result" class="placeholder">Vos 💫merveilleux💫 PS</div>
+  </section>
+
+  <footer>
+    Made with ☕️ by PRV @ ENSTA Bretagne<br>
+    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noreferrer">Faire un don au Bleuet</a>
+  </footer>
+</main>
 </body>
 </html>
