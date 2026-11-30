@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!--
+  The One And Only PS Generator v2 — static edition
+-->
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PS Generator</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="psgen.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo" aria-hidden="true">PS</div>
+    <h1>The One And Only Générateur de PS V2_NG</h1>
+    <p>For polyvalent engineers @ ENSTA Breton</p>
+  </header>
+
+  <section class="card">
+    <label class="field" for="nbrPyramids">Pyramides</label>
+    <input id="nbrPyramids" type="number" min="1" value="1">
+    <p class="hint">Le texte est découpé en autant de pyramides (blocs de lignes consécutives).</p>
+  </section>
+
+  <section>
+    <div class="toolbar" role="toolbar" aria-label="Mise en forme">
+      <button type="button" data-cmd="undo" title="Annuler">↶</button>
+      <button type="button" data-cmd="redo" title="Rétablir">↷</button>
+      <span class="sep"></span>
+      <button type="button" data-cmd="bold" title="Gras"><b>B</b></button>
+      <button type="button" data-cmd="italic" title="Italique"><i>I</i></button>
+      <button type="button" data-cmd="underline" title="Souligné"><u>U</u></button>
+      <button type="button" data-cmd="strikeThrough" title="Barré"><s>S</s></button>
+      <span class="sep"></span>
+      <select id="fontName" title="Police" aria-label="Police">
+        <option value="">Police</option>
+        <option>Arial</option><option>Georgia</option><option>Times New Roman</option>
+        <option>Courier New</option><option>Verdana</option><option>Comic Sans MS</option>
+      </select>
+      <select id="fontSize" title="Taille" aria-label="Taille">
+        <option value="">Taille</option>
+        <option value="1">8 pt</option><option value="2">10 pt</option><option value="3">12 pt</option>
+        <option value="4">14 pt</option><option value="5">18 pt</option><option value="6">24 pt</option>
+        <option value="7">36 pt</option>
+      </select>
+      <span class="sep"></span>
+      <label class="color" title="Couleur du texte">A <input type="color" id="foreColor" value="#d32f2f"></label>
+      <label class="color" title="Surlignage">▮ <input type="color" id="backColor" value="#fff176"></label>
+      <button type="button" data-cmd="removeFormat" title="Effacer la mise en forme">⌫ Format</button>
+      <span class="sep"></span>
+      <div class="emoji-wrap">
+        <button type="button" id="emojiBtn" title="Emojis">😀</button>
+        <div class="emoji-pop" id="emojiPop"></div>
+      </div>
+    </div>
+    <div id="editor" contenteditable="true" spellcheck="true"
+         data-placeholder="Ceci est un texte random&#10;sans contenu particulier&#10;permettant d'illustrer&#10;comment ça marche&#10;en vrai..."
+         aria-label="Votre texte, une ligne par ligne"></div>
+    <p class="hint">Entrez votre texte normalement, ligne après ligne (une ligne = un PS).</p>
+  </section>
+
+  <div class="actions">
+    <button class="primary" id="btn" type="button">Ça part !</button>
+    <button class="secondary" id="copyBtn" type="button" title="Copier le résultat (avec la mise en forme)">📋 Copier</button>
+  </div>
+  <div id="status" role="status" aria-live="polite" style="text-align:center"></div>
+
+  <section class="card">
+    <div class="result-head"><strong>Vos 💫merveilleux💫 PS</strong><span id="count"></span></div>
+    <div id="result" class="placeholder">Vos 💫merveilleux💫 PS</div>
+  </section>
+
+  <footer>
+    Made with ☕️ by PRV @ ENSTA Bretagne<br>
+    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" rel="noreferrer">Faire un don au Bleuet</a>
+  </footer>
+</main>
+</body>
+</html>
